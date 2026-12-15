@@ -43,7 +43,12 @@ class InfoCardWidget extends StatelessWidget {
 
           isStore && isChatAllow ? order.isGuest! ? const SizedBox() : GestureDetector(
             onTap:  messageOnTap as void Function()?,
-            child: Image.asset(Images.chatIcon, width: 24),
+            child: Image.asset(
+              Images.chatIcon,
+              width: 24,
+              height: 24,
+              cacheWidth: context.cacheSize(24),
+            ),
           ) : const SizedBox(),
           SizedBox(width: Dimensions.paddingSizeSmall),
           GestureDetector(
