@@ -173,9 +173,10 @@ class _HomeScreenState extends State<HomeScreen> {
           surfaceTintColor: Theme.of(context).cardColor,
           shadowColor: Theme.of(context).disabledColor.withValues(alpha: 0.5),
           elevation: 2,
+          leadingWidth: 112,
           leading: Padding(
-            padding: const EdgeInsets.all(Dimensions.paddingSizeSmall),
-            child: Image.asset(Images.logo, height: 30, width: 30),
+            padding: const EdgeInsets.symmetric(horizontal: Dimensions.paddingSizeSmall, vertical: 10),
+            child: Image.asset(Images.logo, fit: BoxFit.contain),
           ),
           titleSpacing: 0,
           title: Text(AppConstants.appName, maxLines: 1, overflow: TextOverflow.ellipsis, style: robotoMedium.copyWith(

@@ -5,7 +5,7 @@ import 'package:sixam_mart_delivery/util/images.dart';
 class AppConstants {
   static const String appName = 'TAUSEEL MAKSAB | توصيل مكسب';
   static const double appVersion = 4.2; // Flutter SDK 3.47.5
-  static const String fontFamily = 'Roboto';
+  static const String fontFamily = 'IBM Plex Sans Arabic';
   static const AppMode appMode = AppMode.delivery;
 
   static const String baseUrl = 'https://v3.maksab.om';

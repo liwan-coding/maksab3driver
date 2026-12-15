@@ -1,11 +1,11 @@
 {
-    "name": "eFood Multi-vendor",
-    "short_name": "eFood Multi-vendor",
+    "name": "توصيل مكسب",
+    "short_name": "توصيل مكسب",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A multi-vendor e-commerce web app.",
+    "background_color": "#F3F4F6",
+    "theme_color": "#FF3D00",
+    "description": "تطبيق توصيل مكسب.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
