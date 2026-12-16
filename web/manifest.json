@@ -5,7 +5,7 @@
     "display": "standalone",
     "background_color": "#F3F4F6",
     "theme_color": "#FF3D00",
-    "description": "تطبيق توصيل مكسب.",
+    "description": "تطبيق مندوبي توصيل مكسب.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
