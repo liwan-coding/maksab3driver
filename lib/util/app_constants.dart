@@ -8,7 +8,7 @@ class AppConstants {
   static const String fontFamily = 'Roboto';
   static const AppMode appMode = AppMode.delivery;
 
-  static const String baseUrl = 'https://v3.maksab.om';
+  static const String baseUrl = String.fromEnvironment('API_BASE_URL', defaultValue: 'https://v3.maksab.om');
 
   static const String polylineMapKey = 'YOUR_MAP_KEY_HERE';
   static const String configUri = '/api/v1/config';
